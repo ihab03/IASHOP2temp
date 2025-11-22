@@ -1,0 +1,15 @@
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\bin\Debug\net9.0\IASHOP.DAL.deps.json
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\bin\Debug\net9.0\IASHOP.DAL.runtimeconfig.json
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\bin\Debug\net9.0\IASHOP.DAL.dll
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\bin\Debug\net9.0\IASHOP.DAL.pdb
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\IASHOP.DAL.csproj.AssemblyReference.cache
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\IASHOP.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\IASHOP.DAL.AssemblyInfoInputs.cache
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\IASHOP.DAL.AssemblyInfo.cs
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\IASHOP.DAL.csproj.CoreCompileInputs.cache
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\IASHOP.DAL.dll
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\refint\IASHOP.DAL.dll
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\IASHOP.DAL.pdb
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\IASHOP.DAL.genruntimeconfig.cache
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\ref\IASHOP.DAL.dll
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.DAL\obj\Debug\net9.0\IASHOP.DAL.sourcelink.json

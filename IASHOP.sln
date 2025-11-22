@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IASHOP.PL", "IASHOP.PL\IASHOP.PL.csproj", "{9BDA5209-F2BF-4273-9FF1-4D971F8A356E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IASHOP.BLL", "IASHOP.BLL\IASHOP.BLL.csproj", "{53E78249-6278-4F26-B520-C608ABC82C98}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IASHOP.DAL", "IASHOP.DAL\IASHOP.DAL.csproj", "{A258EF14-4108-40C5-93B8-4AA594230720}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9BDA5209-F2BF-4273-9FF1-4D971F8A356E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BDA5209-F2BF-4273-9FF1-4D971F8A356E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BDA5209-F2BF-4273-9FF1-4D971F8A356E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BDA5209-F2BF-4273-9FF1-4D971F8A356E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53E78249-6278-4F26-B520-C608ABC82C98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53E78249-6278-4F26-B520-C608ABC82C98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53E78249-6278-4F26-B520-C608ABC82C98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53E78249-6278-4F26-B520-C608ABC82C98}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A258EF14-4108-40C5-93B8-4AA594230720}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A258EF14-4108-40C5-93B8-4AA594230720}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A258EF14-4108-40C5-93B8-4AA594230720}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A258EF14-4108-40C5-93B8-4AA594230720}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3B953E98-46FF-4219-A90F-2799A86116CA}
+	EndGlobalSection
+EndGlobal

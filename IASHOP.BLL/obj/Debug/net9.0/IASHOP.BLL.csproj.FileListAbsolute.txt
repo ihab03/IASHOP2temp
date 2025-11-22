@@ -1,0 +1,16 @@
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\bin\Debug\net9.0\IASHOP.BLL.deps.json
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\bin\Debug\net9.0\IASHOP.BLL.dll
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\bin\Debug\net9.0\IASHOP.BLL.pdb
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\bin\Debug\net9.0\IASHOP.DAL.dll
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\bin\Debug\net9.0\IASHOP.DAL.pdb
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\IASHOP.BLL.csproj.AssemblyReference.cache
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\IASHOP.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\IASHOP.BLL.AssemblyInfoInputs.cache
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\IASHOP.BLL.AssemblyInfo.cs
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\IASHOP.BLL.csproj.CoreCompileInputs.cache
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\IASHOP.BLL.csproj.Up2Date
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\IASHOP.BLL.dll
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\refint\IASHOP.BLL.dll
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\IASHOP.BLL.pdb
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\ref\IASHOP.BLL.dll
+C:\Study\palCourse\fullStack\back-end\API Projects\IASHOP\IASHOP.BLL\obj\Debug\net9.0\IASHOP.BLL.sourcelink.json
